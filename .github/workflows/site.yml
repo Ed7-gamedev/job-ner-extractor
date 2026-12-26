@@ -1,0 +1,110 @@
+name: Site
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: pip install numpy pydantic PyYAML pytest
+      - run: npm ci
+      - run: python -m pytest tests -q
+      - run: npm test
+
+  # Converts the newest "model-*" release. Without one, the site is published
+  # with rules and ontology only.
+  model:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    outputs:
+      key: ${{ steps.release.outputs.key }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v7
+      - id: release
+        run: |
+          tag=$(gh release list --limit 50 --json tagName,isDraft \
+            --jq '[.[] | select((.isDraft | not) and (.tagName | startswith("model-")))][0].tagName // ""')
+          if [ -z "$tag" ]; then
+            echo "No model-* release: publishing without the model."
+            exit 0
+          fi
+          assets=$(gh release view "$tag" --json assets --jq '.assets | sort_by(.name) | map(.name + .updatedAt) | join(",")')
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
+          echo "key=model-$(echo "$assets" | cat - scripts/export_onnx.py | sha256sum | cut -c1-16)" >> "$GITHUB_OUTPUT"
+      - id: cache
+        if: steps.release.outputs.tag
+        uses: actions/cache/restore@v6
+        with:
+          path: build/model
+          key: ${{ steps.release.outputs.key }}
+      - if: steps.release.outputs.tag && steps.cache.outputs.cache-hit != 'true'
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Convert to ONNX
+        if: steps.release.outputs.tag && steps.cache.outputs.cache-hit != 'true'
+        env:
+          TAG: ${{ steps.release.outputs.tag }}
+        run: |
+          pip install torch==2.9.1 --index-url https://download.pytorch.org/whl/cpu
+          pip install transformers==4.57.1 onnx==1.19.1 onnxruntime==1.23.1 PyYAML pytest
+          python -m pytest tests/test_export_onnx.py -q
+          gh release download "$TAG" --dir build/checkpoint
+          python scripts/export_onnx.py --checkpoint build/checkpoint --out build/model
+      - if: steps.release.outputs.tag && steps.cache.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v6
+        with:
+          path: build/model
+          key: ${{ steps.release.outputs.key }}
+
+  publish:
+    needs: [test, model]
+    # A failed conversion must not take the site down: it goes out without the model.
+    if: ${{ !cancelled() && needs.test.result == 'success' && needs.model.result != 'skipped' }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - if: needs.model.result == 'success' && needs.model.outputs.key
+        uses: actions/cache/restore@v6
+        with:
+          path: build/model
+          key: ${{ needs.model.outputs.key }}
+      - run: pip install PyYAML
+      - run: python scripts/build_site.py --out dist --model build/model
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+      - id: deploy
+        uses: actions/deploy-pages@v5

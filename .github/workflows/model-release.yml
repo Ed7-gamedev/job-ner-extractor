@@ -1,0 +1,20 @@
+name: Model release
+
+# Pages only accepts deployments from main, so a new model starts the site
+# workflow there instead of deploying from the release tag.
+on:
+  release:
+    types: [published]
+
+permissions:
+  actions: write
+
+jobs:
+  rebuild:
+    if: startsWith(github.event.release.tag_name, 'model-')
+    runs-on: ubuntu-latest
+    steps:
+      - run: gh workflow run site.yml --ref main
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
