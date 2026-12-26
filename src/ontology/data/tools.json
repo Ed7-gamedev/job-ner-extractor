@@ -1,0 +1,66 @@
+[
+  {
+    "id": "tool_001",
+    "canonical_name": "Docker",
+    "category": "TOOL",
+    "parent_category": "SKILL",
+    "aliases": ["Docker Compose"],
+    "languages": {"en": ["Docker"], "pt": ["Docker"], "es": ["Docker"], "fr": ["Docker"]}
+  },
+  {
+    "id": "tool_002",
+    "canonical_name": "Kubernetes",
+    "category": "TOOL",
+    "parent_category": "SKILL",
+    "aliases": ["K8s"],
+    "languages": {"en": ["Kubernetes"], "pt": ["Kubernetes"], "es": ["Kubernetes"], "fr": ["Kubernetes"]}
+  },
+  {
+    "id": "tool_003",
+    "canonical_name": "Git",
+    "category": "TOOL",
+    "parent_category": "SKILL",
+    "aliases": [],
+    "languages": {"en": ["Git"], "pt": ["Git"], "es": ["Git"], "fr": ["Git"]}
+  },
+  {
+    "id": "tool_004",
+    "canonical_name": "GitHub",
+    "category": "TOOL",
+    "parent_category": "SKILL",
+    "aliases": ["GitHub Actions"],
+    "languages": {"en": ["GitHub"], "pt": ["GitHub"], "es": ["GitHub"], "fr": ["GitHub"]}
+  },
+  {
+    "id": "tool_005",
+    "canonical_name": "GitLab",
+    "category": "TOOL",
+    "parent_category": "SKILL",
+    "aliases": ["GitLab CI"],
+    "languages": {"en": ["GitLab"], "pt": ["GitLab"], "es": ["GitLab"], "fr": ["GitLab"]}
+  },
+  {
+    "id": "tool_006",
+    "canonical_name": "Terraform",
+    "category": "TOOL",
+    "parent_category": "SKILL",
+    "aliases": [],
+    "languages": {"en": ["Terraform"], "pt": ["Terraform"], "es": ["Terraform"], "fr": ["Terraform"]}
+  },
+  {
+    "id": "tool_007",
+    "canonical_name": "Jenkins",
+    "category": "TOOL",
+    "parent_category": "SKILL",
+    "aliases": [],
+    "languages": {"en": ["Jenkins"], "pt": ["Jenkins"], "es": ["Jenkins"], "fr": ["Jenkins"]}
+  },
+  {
+    "id": "tool_008",
+    "canonical_name": "Ansible",
+    "category": "TOOL",
+    "parent_category": "SKILL",
+    "aliases": [],
+    "languages": {"en": ["Ansible"], "pt": ["Ansible"], "es": ["Ansible"], "fr": ["Ansible"]}
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "ind_001",
+    "canonical_name": "Healthcare",
+    "category": "INDUSTRY",
+    "parent_category": null,
+    "aliases": ["HealthTech", "Saúde", "Salud", "Santé"],
+    "languages": {"en": ["Healthcare"], "pt": ["Saúde"], "es": ["Salud"], "fr": ["Santé"]}
+  },
+  {
+    "id": "ind_002",
+    "canonical_name": "Finance",
+    "category": "INDUSTRY",
+    "parent_category": null,
+    "aliases": ["FinTech", "Financial Services", "Finanças", "Finanzas"],
+    "languages": {"en": ["Finance", "FinTech"], "pt": ["Finanças", "FinTech"], "es": ["Finanzas"], "fr": ["Finance"]}
+  },
+  {
+    "id": "ind_003",
+    "canonical_name": "E-commerce",
+    "category": "INDUSTRY",
+    "parent_category": null,
+    "aliases": ["Ecommerce", "Comércio Eletrônico", "Varejo"],
+    "languages": {"en": ["E-commerce"], "pt": ["E-commerce", "Comércio Eletrônico"], "es": ["Comercio Electrónico"], "fr": ["E-commerce"]}
+  }
+]

@@ -1,0 +1,47 @@
+# Job NER Extractor 2.0 — Global Configuration
+
+app:
+  name: "Job NER Extractor 2.0"
+  version: "2.0.0"
+  processing_mode: "offline"
+
+preprocessing:
+  normalize_whitespace: true
+  remove_control_chars: true
+  detect_language: true
+  split_sections: true
+
+ner:
+  # Options: transformer | spacy | hybrid
+  engine: "transformer"
+  model: "xlm-roberta-base"
+  model_path: "checkpoint-200"
+  onnx_path: "models/transformer_onnx/model_quantized.onnx"
+  use_onnx: false
+  # Fallback engine if primary model is unavailable: spacy | none
+  fallback: "spacy"
+  spacy_model_path: "models/ner/model-best"
+  device: "cpu"
+  max_length: 256
+  local_files_only: true
+  confidence_threshold: 0.50
+
+regex:
+  enabled: true
+  extract_cargo_phrases: true
+
+ontology:
+  enabled: true
+  data_dir: "src/ontology/data"
+  enable_exact_matching: true
+
+semantic:
+  enabled: false
+  model: "intfloat/multilingual-e5-small"
+  local_files_only: true
+  threshold: 0.82
+  max_ngram: 3
+
+pipeline:
+  allow_nested_entities: true
+  deduplicate: true

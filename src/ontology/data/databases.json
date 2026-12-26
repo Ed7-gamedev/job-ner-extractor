@@ -1,0 +1,66 @@
+[
+  {
+    "id": "db_001",
+    "canonical_name": "PostgreSQL",
+    "category": "DATABASE",
+    "parent_category": "SKILL",
+    "aliases": ["Postgres", "Postgre SQL"],
+    "languages": {"en": ["PostgreSQL"], "pt": ["PostgreSQL"], "es": ["PostgreSQL"], "fr": ["PostgreSQL"]}
+  },
+  {
+    "id": "db_002",
+    "canonical_name": "MySQL",
+    "category": "DATABASE",
+    "parent_category": "SKILL",
+    "aliases": [],
+    "languages": {"en": ["MySQL"], "pt": ["MySQL"], "es": ["MySQL"], "fr": ["MySQL"]}
+  },
+  {
+    "id": "db_003",
+    "canonical_name": "MongoDB",
+    "category": "DATABASE",
+    "parent_category": "SKILL",
+    "aliases": ["Mongo"],
+    "languages": {"en": ["MongoDB"], "pt": ["MongoDB"], "es": ["MongoDB"], "fr": ["MongoDB"]}
+  },
+  {
+    "id": "db_004",
+    "canonical_name": "Redis",
+    "category": "DATABASE",
+    "parent_category": "SKILL",
+    "aliases": [],
+    "languages": {"en": ["Redis"], "pt": ["Redis"], "es": ["Redis"], "fr": ["Redis"]}
+  },
+  {
+    "id": "db_005",
+    "canonical_name": "Elasticsearch",
+    "category": "DATABASE",
+    "parent_category": "SKILL",
+    "aliases": ["Elastic Search", "OpenSearch"],
+    "languages": {"en": ["Elasticsearch"], "pt": ["Elasticsearch"], "es": ["Elasticsearch"], "fr": ["Elasticsearch"]}
+  },
+  {
+    "id": "db_006",
+    "canonical_name": "SQLite",
+    "category": "DATABASE",
+    "parent_category": "SKILL",
+    "aliases": [],
+    "languages": {"en": ["SQLite"], "pt": ["SQLite"], "es": ["SQLite"], "fr": ["SQLite"]}
+  },
+  {
+    "id": "db_007",
+    "canonical_name": "DynamoDB",
+    "category": "DATABASE",
+    "parent_category": "SKILL",
+    "aliases": ["AWS DynamoDB"],
+    "languages": {"en": ["DynamoDB"], "pt": ["DynamoDB"], "es": ["DynamoDB"], "fr": ["DynamoDB"]}
+  },
+  {
+    "id": "db_008",
+    "canonical_name": "SQL Server",
+    "category": "DATABASE",
+    "parent_category": "SKILL",
+    "aliases": ["MSSQL", "Microsoft SQL Server"],
+    "languages": {"en": ["SQL Server"], "pt": ["SQL Server"], "es": ["SQL Server"], "fr": ["SQL Server"]}
+  }
+]

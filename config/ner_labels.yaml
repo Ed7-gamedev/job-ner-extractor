@@ -1,0 +1,115 @@
+# Unified NER Taxonomy & Hierarchy
+
+labels:
+  ROLE:
+    description: "Job titles and professional roles"
+    parent: null
+    structured_key: "roles"
+  SKILL:
+    description: "General technical and soft skills"
+    parent: null
+    structured_key: "skills"
+  PROGRAMMING_LANGUAGE:
+    description: "Programming and query languages"
+    parent: "SKILL"
+    structured_key: "programming_languages"
+  FRAMEWORK:
+    description: "Software frameworks and libraries"
+    parent: "SKILL"
+    structured_key: "frameworks"
+  DATABASE:
+    description: "Relational and NoSQL databases"
+    parent: "SKILL"
+    structured_key: "databases"
+  CLOUD_PLATFORM:
+    description: "Cloud providers and managed cloud services"
+    parent: "SKILL"
+    structured_key: "cloud_platforms"
+  TOOL:
+    description: "DevOps, VCS, build, and productivity tools"
+    parent: "SKILL"
+    structured_key: "tools"
+  CERTIFICATION:
+    description: "Professional certifications"
+    parent: null
+    structured_key: "certifications"
+  EDUCATION:
+    description: "Academic degrees and fields of study"
+    parent: null
+    structured_key: "education"
+  LOCATION:
+    description: "Cities, states, countries, and regions"
+    parent: null
+    structured_key: "locations"
+  INDUSTRY:
+    description: "Industry sectors and domains"
+    parent: null
+    structured_key: "industries"
+
+  # Deterministic / Regex-focused categories
+  EXPERIENCE:
+    description: "Years of professional experience"
+    parent: null
+    structured_key: "experience"
+  SALARY:
+    description: "Compensation and salary ranges"
+    parent: null
+    structured_key: "salary"
+  CURRENCY:
+    description: "Currency codes and symbols"
+    parent: null
+    structured_key: "currencies"
+  EMAIL:
+    description: "Contact email addresses"
+    parent: null
+    structured_key: "emails"
+  PHONE:
+    description: "Contact phone numbers"
+    parent: null
+    structured_key: "phones"
+  DATE:
+    description: "Dates and deadlines"
+    parent: null
+    structured_key: "dates"
+  WORK_MODEL:
+    description: "Remote, hybrid, or on-site work model"
+    parent: null
+    structured_key: "work_models"
+  CONTRACT:
+    description: "Employment contract type"
+    parent: null
+    structured_key: "contracts"
+
+# Legacy spaCy label aliases -> v2 canonical labels
+legacy_label_map:
+  CARGO: "ROLE"
+  CARGO_PHRASE: "ROLE"
+  CLOUD: "CLOUD_PLATFORM"
+  CONCEPT: "SKILL"
+  LANGUAGE: "SKILL"
+
+# BIO tag list for Transformer NER training
+bio_labels:
+  - "O"
+  - "B-ROLE"
+  - "I-ROLE"
+  - "B-SKILL"
+  - "I-SKILL"
+  - "B-PROGRAMMING_LANGUAGE"
+  - "I-PROGRAMMING_LANGUAGE"
+  - "B-FRAMEWORK"
+  - "I-FRAMEWORK"
+  - "B-DATABASE"
+  - "I-DATABASE"
+  - "B-CLOUD_PLATFORM"
+  - "I-CLOUD_PLATFORM"
+  - "B-TOOL"
+  - "I-TOOL"
+  - "B-CERTIFICATION"
+  - "I-CERTIFICATION"
+  - "B-EDUCATION"
+  - "I-EDUCATION"
+  - "B-LOCATION"
+  - "I-LOCATION"
+  - "B-INDUSTRY"
+  - "I-INDUSTRY"

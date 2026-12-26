@@ -1,0 +1,46 @@
+# Ambientes virtuais
+.venv/
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Arquivos de cache e compilados
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDEs e Editores
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dados brutos e Datasets
+*.json
+!src/ontology/data/*.json
+!web/*.json
+!package.json
+!package-lock.json
+*.csv
+*.tsv
+
+# Modelos pesados e binários do spaCy
+models/
+models5/
+modelsv*/
+checkpoint-*/
+*.spacy
+*.zip
+
+# Build
+*.egg-info/
+node_modules/
+build/
+dist/
+
+# Logs e Saídas de Teste
+*.log
+validation_*.txt
+validationtxt

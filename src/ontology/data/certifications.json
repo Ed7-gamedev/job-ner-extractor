@@ -1,0 +1,26 @@
+[
+  {
+    "id": "cert_001",
+    "canonical_name": "AWS Certified",
+    "category": "CERTIFICATION",
+    "parent_category": null,
+    "aliases": ["AWS Certified Solutions Architect", "AWS Certified Developer"],
+    "languages": {"en": ["AWS Certified"], "pt": ["AWS Certified"], "es": ["AWS Certified"], "fr": ["AWS Certified"]}
+  },
+  {
+    "id": "cert_002",
+    "canonical_name": "CKA",
+    "category": "CERTIFICATION",
+    "parent_category": null,
+    "aliases": ["Certified Kubernetes Administrator"],
+    "languages": {"en": ["Certified Kubernetes Administrator", "CKA"], "pt": ["CKA"], "es": ["CKA"], "fr": ["CKA"]}
+  },
+  {
+    "id": "cert_003",
+    "canonical_name": "PMP",
+    "category": "CERTIFICATION",
+    "parent_category": null,
+    "aliases": ["Project Management Professional"],
+    "languages": {"en": ["PMP"], "pt": ["PMP"], "es": ["PMP"], "fr": ["PMP"]}
+  }
+]

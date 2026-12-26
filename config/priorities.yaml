@@ -1,0 +1,52 @@
+# Source priority configuration per entity category
+# Higher position (earlier in list) = higher priority when resolving overlaps.
+
+category_priorities:
+  SALARY: ["regex", "transformer", "spacy"]
+  EXPERIENCE: ["regex", "transformer", "spacy"]
+  CURRENCY: ["regex", "transformer", "spacy"]
+  EMAIL: ["regex", "transformer", "spacy"]
+  PHONE: ["regex", "transformer", "spacy"]
+  DATE: ["regex", "transformer", "spacy"]
+  WORK_MODEL: ["regex", "transformer", "spacy"]
+  CONTRACT: ["regex", "transformer", "spacy"]
+  PROGRAMMING_LANGUAGE: ["transformer", "ontology", "semantic", "spacy", "regex"]
+  FRAMEWORK: ["transformer", "ontology", "semantic", "spacy", "regex"]
+  DATABASE: ["transformer", "ontology", "semantic", "spacy", "regex"]
+  CLOUD_PLATFORM: ["transformer", "ontology", "semantic", "spacy", "regex"]
+  TOOL: ["transformer", "ontology", "semantic", "spacy", "regex"]
+  ROLE: ["transformer", "regex", "ontology", "spacy"]
+  SKILL: ["transformer", "ontology", "semantic", "spacy", "regex"]
+  CERTIFICATION: ["transformer", "ontology", "semantic", "spacy"]
+  EDUCATION: ["transformer", "spacy", "regex"]
+  LOCATION: ["transformer", "spacy"]
+  INDUSTRY: ["transformer", "ontology", "semantic", "spacy"]
+
+default_source_priority:
+  - "regex"
+  - "transformer"
+  - "ontology"
+  - "semantic"
+  - "spacy"
+
+# Relative category weights when two different categories overlap
+category_weights:
+  SALARY: 110
+  EXPERIENCE: 105
+  EMAIL: 105
+  PHONE: 105
+  DATE: 100
+  ROLE: 95
+  CONTRACT: 85
+  PROGRAMMING_LANGUAGE: 80
+  FRAMEWORK: 78
+  DATABASE: 76
+  CLOUD_PLATFORM: 76
+  TOOL: 74
+  CERTIFICATION: 72
+  SKILL: 70
+  EDUCATION: 65
+  INDUSTRY: 60
+  WORK_MODEL: 55
+  LOCATION: 50
+  CURRENCY: 45

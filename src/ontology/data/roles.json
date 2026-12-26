@@ -1,0 +1,54 @@
+[
+  {
+    "id": "role_001",
+    "canonical_name": "Software Engineer",
+    "category": "ROLE",
+    "parent_category": null,
+    "aliases": ["Engenheiro de Software", "Ingeniero de Software", "Ingénieur Logiciel", "SWE"],
+    "languages": {
+      "en": ["Software Engineer"],
+      "pt": ["Engenheiro de Software", "Engenheira de Software"],
+      "es": ["Ingeniero de Software"],
+      "fr": ["Ingénieur Logiciel"]
+    }
+  },
+  {
+    "id": "role_002",
+    "canonical_name": "Software Developer",
+    "category": "ROLE",
+    "parent_category": null,
+    "aliases": ["Developer", "Desenvolvedor", "Desarrollador", "Développeur"],
+    "languages": {
+      "en": ["Software Developer", "Developer"],
+      "pt": ["Desenvolvedor", "Desenvolvedora"],
+      "es": ["Desarrollador"],
+      "fr": ["Développeur"]
+    }
+  },
+  {
+    "id": "role_003",
+    "canonical_name": "Data Scientist",
+    "category": "ROLE",
+    "parent_category": null,
+    "aliases": ["Cientista de Dados", "Científico de Datos"],
+    "languages": {
+      "en": ["Data Scientist"],
+      "pt": ["Cientista de Dados"],
+      "es": ["Científico de Datos"],
+      "fr": ["Data Scientist"]
+    }
+  },
+  {
+    "id": "role_004",
+    "canonical_name": "DevOps Engineer",
+    "category": "ROLE",
+    "parent_category": null,
+    "aliases": ["Engenheiro DevOps", "SRE", "Site Reliability Engineer"],
+    "languages": {
+      "en": ["DevOps Engineer", "SRE"],
+      "pt": ["Engenheiro DevOps"],
+      "es": ["Ingeniero DevOps"],
+      "fr": ["Ingénieur DevOps"]
+    }
+  }
+]

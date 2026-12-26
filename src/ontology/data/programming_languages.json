@@ -1,0 +1,114 @@
+[
+  {
+    "id": "lang_001",
+    "canonical_name": "Python",
+    "category": "PROGRAMMING_LANGUAGE",
+    "parent_category": "SKILL",
+    "aliases": ["python3", "py"],
+    "languages": {"en": ["Python"], "pt": ["Python"], "es": ["Python"], "fr": ["Python"]}
+  },
+  {
+    "id": "lang_002",
+    "canonical_name": "JavaScript",
+    "category": "PROGRAMMING_LANGUAGE",
+    "parent_category": "SKILL",
+    "aliases": ["JS", "Javascript", "ECMAScript", "Java Script"],
+    "languages": {"en": ["JavaScript"], "pt": ["JavaScript"], "es": ["JavaScript"], "fr": ["JavaScript"]}
+  },
+  {
+    "id": "lang_003",
+    "canonical_name": "TypeScript",
+    "category": "PROGRAMMING_LANGUAGE",
+    "parent_category": "SKILL",
+    "aliases": ["TS", "Typescript"],
+    "languages": {"en": ["TypeScript"], "pt": ["TypeScript"], "es": ["TypeScript"], "fr": ["TypeScript"]}
+  },
+  {
+    "id": "lang_004",
+    "canonical_name": "Java",
+    "category": "PROGRAMMING_LANGUAGE",
+    "parent_category": "SKILL",
+    "aliases": ["Java SE", "Java EE", "JDK"],
+    "languages": {"en": ["Java"], "pt": ["Java"], "es": ["Java"], "fr": ["Java"]}
+  },
+  {
+    "id": "lang_005",
+    "canonical_name": "C#",
+    "category": "PROGRAMMING_LANGUAGE",
+    "parent_category": "SKILL",
+    "aliases": ["CSharp", "C Sharp"],
+    "languages": {"en": ["C#"], "pt": ["C#"], "es": ["C#"], "fr": ["C#"]}
+  },
+  {
+    "id": "lang_006",
+    "canonical_name": "C++",
+    "category": "PROGRAMMING_LANGUAGE",
+    "parent_category": "SKILL",
+    "aliases": ["CPP"],
+    "languages": {"en": ["C++"], "pt": ["C++"], "es": ["C++"], "fr": ["C++"]}
+  },
+  {
+    "id": "lang_007",
+    "canonical_name": "Go",
+    "category": "PROGRAMMING_LANGUAGE",
+    "parent_category": "SKILL",
+    "aliases": ["Golang"],
+    "languages": {"en": ["Go", "Golang"], "pt": ["Go", "Golang"], "es": ["Go", "Golang"], "fr": ["Go", "Golang"]}
+  },
+  {
+    "id": "lang_008",
+    "canonical_name": "Rust",
+    "category": "PROGRAMMING_LANGUAGE",
+    "parent_category": "SKILL",
+    "aliases": [],
+    "languages": {"en": ["Rust"], "pt": ["Rust"], "es": ["Rust"], "fr": ["Rust"]}
+  },
+  {
+    "id": "lang_009",
+    "canonical_name": "PHP",
+    "category": "PROGRAMMING_LANGUAGE",
+    "parent_category": "SKILL",
+    "aliases": ["PHP8", "PHP 8"],
+    "languages": {"en": ["PHP"], "pt": ["PHP"], "es": ["PHP"], "fr": ["PHP"]}
+  },
+  {
+    "id": "lang_010",
+    "canonical_name": "SQL",
+    "category": "PROGRAMMING_LANGUAGE",
+    "parent_category": "SKILL",
+    "aliases": ["PL/SQL", "T-SQL"],
+    "languages": {"en": ["SQL"], "pt": ["SQL"], "es": ["SQL"], "fr": ["SQL"]}
+  },
+  {
+    "id": "lang_011",
+    "canonical_name": "Kotlin",
+    "category": "PROGRAMMING_LANGUAGE",
+    "parent_category": "SKILL",
+    "aliases": [],
+    "languages": {"en": ["Kotlin"], "pt": ["Kotlin"], "es": ["Kotlin"], "fr": ["Kotlin"]}
+  },
+  {
+    "id": "lang_012",
+    "canonical_name": "Swift",
+    "category": "PROGRAMMING_LANGUAGE",
+    "parent_category": "SKILL",
+    "aliases": [],
+    "languages": {"en": ["Swift"], "pt": ["Swift"], "es": ["Swift"], "fr": ["Swift"]}
+  },
+  {
+    "id": "lang_013",
+    "canonical_name": "Ruby",
+    "category": "PROGRAMMING_LANGUAGE",
+    "parent_category": "SKILL",
+    "aliases": [],
+    "languages": {"en": ["Ruby"], "pt": ["Ruby"], "es": ["Ruby"], "fr": ["Ruby"]}
+  },
+  {
+    "id": "lang_014",
+    "canonical_name": "Scala",
+    "category": "PROGRAMMING_LANGUAGE",
+    "parent_category": "SKILL",
+    "aliases": [],
+    "languages": {"en": ["Scala"], "pt": ["Scala"], "es": ["Scala"], "fr": ["Scala"]}
+  }
+]

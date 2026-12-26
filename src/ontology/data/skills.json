@@ -1,0 +1,94 @@
+[
+  {
+    "id": "skill_001",
+    "canonical_name": "CI/CD",
+    "category": "SKILL",
+    "parent_category": null,
+    "aliases": ["CICD", "Continuous Integration", "Continuous Delivery"],
+    "languages": {
+      "en": ["CI/CD", "Continuous Integration"],
+      "pt": ["CI/CD", "Integração Contínua", "Entrega Contínua"],
+      "es": ["CI/CD", "Integración Continua"],
+      "fr": ["CI/CD", "Intégration Continue"]
+    }
+  },
+  {
+    "id": "skill_002",
+    "canonical_name": "Microservices",
+    "category": "SKILL",
+    "parent_category": null,
+    "aliases": ["Microsserviços", "Microservicios", "Micro-services"],
+    "languages": {
+      "en": ["Microservices"],
+      "pt": ["Microsserviços", "Arquitetura de Microsserviços"],
+      "es": ["Microservicios"],
+      "fr": ["Microservices"]
+    }
+  },
+  {
+    "id": "skill_003",
+    "canonical_name": "Machine Learning",
+    "category": "SKILL",
+    "parent_category": null,
+    "aliases": ["ML", "Aprendizado de Máquina"],
+    "languages": {
+      "en": ["Machine Learning"],
+      "pt": ["Machine Learning", "Aprendizado de Máquina"],
+      "es": ["Machine Learning", "Aprendizaje Automático"],
+      "fr": ["Machine Learning", "Apprentissage Automatique"]
+    }
+  },
+  {
+    "id": "skill_004",
+    "canonical_name": "DevOps",
+    "category": "SKILL",
+    "parent_category": null,
+    "aliases": ["GitOps"],
+    "languages": {"en": ["DevOps"], "pt": ["DevOps"], "es": ["DevOps"], "fr": ["DevOps"]}
+  },
+  {
+    "id": "skill_005",
+    "canonical_name": "REST API",
+    "category": "SKILL",
+    "parent_category": null,
+    "aliases": ["REST", "RESTful", "API REST", "APIs REST"],
+    "languages": {"en": ["REST API"], "pt": ["API REST"], "es": ["API REST"], "fr": ["API REST"]}
+  },
+  {
+    "id": "skill_006",
+    "canonical_name": "GraphQL",
+    "category": "SKILL",
+    "parent_category": null,
+    "aliases": [],
+    "languages": {"en": ["GraphQL"], "pt": ["GraphQL"], "es": ["GraphQL"], "fr": ["GraphQL"]}
+  },
+  {
+    "id": "skill_007",
+    "canonical_name": "Scrum",
+    "category": "SKILL",
+    "parent_category": null,
+    "aliases": ["Agile", "Metodologias Ágeis", "Kanban"],
+    "languages": {"en": ["Scrum", "Agile"], "pt": ["Scrum", "Metodologias Ágeis"], "es": ["Scrum", "Ágil"], "fr": ["Scrum", "Agile"]}
+  },
+  {
+    "id": "skill_008",
+    "canonical_name": "Problem Solving",
+    "category": "SKILL",
+    "parent_category": null,
+    "aliases": ["Resolução de Problemas", "Resolución de Problemas", "Résolution de Problèmes"],
+    "languages": {
+      "en": ["Problem Solving"],
+      "pt": ["Resolução de Problemas"],
+      "es": ["Resolución de Problemas"],
+      "fr": ["Résolution de Problèmes"]
+    }
+  },
+  {
+    "id": "skill_009",
+    "canonical_name": "TDD",
+    "category": "SKILL",
+    "parent_category": null,
+    "aliases": ["Test-Driven Development", "Desenvolvimento Orientado a Testes"],
+    "languages": {"en": ["TDD"], "pt": ["TDD"], "es": ["TDD"], "fr": ["TDD"]}
+  }
+]

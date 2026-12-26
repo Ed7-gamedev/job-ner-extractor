@@ -1,0 +1,34 @@
+[
+  {
+    "id": "cloud_001",
+    "canonical_name": "AWS",
+    "category": "CLOUD_PLATFORM",
+    "parent_category": "SKILL",
+    "aliases": ["Amazon Web Services", "AWS S3", "AWS EC2", "AWS RDS", "AWS Lambda"],
+    "languages": {"en": ["AWS"], "pt": ["AWS"], "es": ["AWS"], "fr": ["AWS"]}
+  },
+  {
+    "id": "cloud_002",
+    "canonical_name": "Azure",
+    "category": "CLOUD_PLATFORM",
+    "parent_category": "SKILL",
+    "aliases": ["Microsoft Azure"],
+    "languages": {"en": ["Azure"], "pt": ["Azure"], "es": ["Azure"], "fr": ["Azure"]}
+  },
+  {
+    "id": "cloud_003",
+    "canonical_name": "Google Cloud",
+    "category": "CLOUD_PLATFORM",
+    "parent_category": "SKILL",
+    "aliases": ["GCP", "Google Cloud Platform"],
+    "languages": {"en": ["Google Cloud"], "pt": ["Google Cloud"], "es": ["Google Cloud"], "fr": ["Google Cloud"]}
+  },
+  {
+    "id": "cloud_004",
+    "canonical_name": "Firebase",
+    "category": "CLOUD_PLATFORM",
+    "parent_category": "SKILL",
+    "aliases": [],
+    "languages": {"en": ["Firebase"], "pt": ["Firebase"], "es": ["Firebase"], "fr": ["Firebase"]}
+  }
+]

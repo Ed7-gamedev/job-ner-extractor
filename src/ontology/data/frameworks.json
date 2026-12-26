@@ -1,0 +1,114 @@
+[
+  {
+    "id": "fw_001",
+    "canonical_name": "React",
+    "category": "FRAMEWORK",
+    "parent_category": "SKILL",
+    "aliases": ["React.js", "ReactJS"],
+    "languages": {"en": ["React"], "pt": ["React"], "es": ["React"], "fr": ["React"]}
+  },
+  {
+    "id": "fw_002",
+    "canonical_name": "Django",
+    "category": "FRAMEWORK",
+    "parent_category": "SKILL",
+    "aliases": ["Django REST Framework", "DRF"],
+    "languages": {"en": ["Django"], "pt": ["Django"], "es": ["Django"], "fr": ["Django"]}
+  },
+  {
+    "id": "fw_003",
+    "canonical_name": "FastAPI",
+    "category": "FRAMEWORK",
+    "parent_category": "SKILL",
+    "aliases": ["Fast API"],
+    "languages": {"en": ["FastAPI"], "pt": ["FastAPI"], "es": ["FastAPI"], "fr": ["FastAPI"]}
+  },
+  {
+    "id": "fw_004",
+    "canonical_name": "Flask",
+    "category": "FRAMEWORK",
+    "parent_category": "SKILL",
+    "aliases": [],
+    "languages": {"en": ["Flask"], "pt": ["Flask"], "es": ["Flask"], "fr": ["Flask"]}
+  },
+  {
+    "id": "fw_005",
+    "canonical_name": "Spring Boot",
+    "category": "FRAMEWORK",
+    "parent_category": "SKILL",
+    "aliases": ["Spring", "Spring Framework"],
+    "languages": {"en": ["Spring Boot"], "pt": ["Spring Boot"], "es": ["Spring Boot"], "fr": ["Spring Boot"]}
+  },
+  {
+    "id": "fw_006",
+    "canonical_name": "Angular",
+    "category": "FRAMEWORK",
+    "parent_category": "SKILL",
+    "aliases": ["AngularJS"],
+    "languages": {"en": ["Angular"], "pt": ["Angular"], "es": ["Angular"], "fr": ["Angular"]}
+  },
+  {
+    "id": "fw_007",
+    "canonical_name": "Vue.js",
+    "category": "FRAMEWORK",
+    "parent_category": "SKILL",
+    "aliases": ["Vue", "VueJS"],
+    "languages": {"en": ["Vue.js"], "pt": ["Vue.js"], "es": ["Vue.js"], "fr": ["Vue.js"]}
+  },
+  {
+    "id": "fw_008",
+    "canonical_name": "Next.js",
+    "category": "FRAMEWORK",
+    "parent_category": "SKILL",
+    "aliases": ["NextJS"],
+    "languages": {"en": ["Next.js"], "pt": ["Next.js"], "es": ["Next.js"], "fr": ["Next.js"]}
+  },
+  {
+    "id": "fw_009",
+    "canonical_name": "Node.js",
+    "category": "FRAMEWORK",
+    "parent_category": "SKILL",
+    "aliases": ["NodeJS", "Node"],
+    "languages": {"en": ["Node.js"], "pt": ["Node.js"], "es": ["Node.js"], "fr": ["Node.js"]}
+  },
+  {
+    "id": "fw_010",
+    "canonical_name": "NestJS",
+    "category": "FRAMEWORK",
+    "parent_category": "SKILL",
+    "aliases": ["Nest.js"],
+    "languages": {"en": ["NestJS"], "pt": ["NestJS"], "es": ["NestJS"], "fr": ["NestJS"]}
+  },
+  {
+    "id": "fw_011",
+    "canonical_name": "PyTorch",
+    "category": "FRAMEWORK",
+    "parent_category": "SKILL",
+    "aliases": ["Torch"],
+    "languages": {"en": ["PyTorch"], "pt": ["PyTorch"], "es": ["PyTorch"], "fr": ["PyTorch"]}
+  },
+  {
+    "id": "fw_012",
+    "canonical_name": "TensorFlow",
+    "category": "FRAMEWORK",
+    "parent_category": "SKILL",
+    "aliases": ["TF"],
+    "languages": {"en": ["TensorFlow"], "pt": ["TensorFlow"], "es": ["TensorFlow"], "fr": ["TensorFlow"]}
+  },
+  {
+    "id": "fw_013",
+    "canonical_name": ".NET",
+    "category": "FRAMEWORK",
+    "parent_category": "SKILL",
+    "aliases": [".NET Core", "ASP.NET", "DotNet"],
+    "languages": {"en": [".NET"], "pt": [".NET"], "es": [".NET"], "fr": [".NET"]}
+  },
+  {
+    "id": "fw_014",
+    "canonical_name": "Laravel",
+    "category": "FRAMEWORK",
+    "parent_category": "SKILL",
+    "aliases": [],
+    "languages": {"en": ["Laravel"], "pt": ["Laravel"], "es": ["Laravel"], "fr": ["Laravel"]}
+  }
+]
